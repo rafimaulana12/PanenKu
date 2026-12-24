@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Latar hijau -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Batang -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,84h4v-34h-4z" />
+
+    <!-- Daun kiri -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M52,70C40,70 32,62 30,50C42,50 51,56 52,70z" />
+
+    <!-- Daun kanan -->
+    <path
+        android:fillColor="#A5D6A7"
+        android:pathData="M56,62C68,62 76,54 78,42C66,42 57,48 56,62z" />
+
+    <!-- Bulir emas di puncak -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M54,18C60,26 61,34 54,46C47,34 48,26 54,18z" />
+</vector>
