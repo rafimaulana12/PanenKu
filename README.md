@@ -3,15 +3,15 @@
 Aplikasi Android untuk mencatat **biaya tanam/pakan, hasil panen, dan penjualan** hasil kebun atau ternak kecil, lalu menghitung untung atau rugi secara otomatis.
 
 Proyek Kelompok Inovasi Aplikasi, UAS Mobile Programming, Universitas Aisyah Pringsewu.
-Subtema: Ketahanan Pangan dan Pemberdayaan Masyarakat (UMKM).
+Subtema: Pemberdayaan Masyarakat (UMKM).
 
-## Anggota Kelompok (Kelompok [nomor kelompok])
+## Anggota Kelompok 5
 
 | No | Nama | NPM | Peran |
 |----|------|-----|-------|
-| 1 | Muhamad Adi Winata | 240201004 | ViewModel, LiveData, dan Navigation |
-| 2 | Muhamad Rafi Maulana | 240201001 | Data layer (Room dan Repository) |
-| 3 | M. Arifur Rokhman | 240201032 | UI/UX dan RecyclerView |
+| 1 | Muhamad Adi Winata | 240201004 | Analisis masalah, solusi, dan UI/UX (layout XML, tema) |
+| 2 | Muhamad Rafi Maulana | 240201001 | Data layer dan RecyclerView |
+| 3 | M. Arifur Rokhman | 240201032 | ViewModel dan Navigation |
 | 4 | Reza Artikamevia | 240201048 | WorkManager, pengujian, dan dokumentasi |
 
 ## Cara Menjalankan
@@ -22,7 +22,7 @@ Subtema: Ketahanan Pangan dan Pemberdayaan Masyarakat (UMKM).
 3. Saat diminta, izinkan notifikasi (Android 13 ke atas).
 
 **Menjalankan dari source code**
-1. Buka folder project di Android Studio (File > Open).
+1. Buka folder `PanenKu/PanenKu` di Android Studio (File > Open).
 2. Tunggu Gradle sync selesai (butuh internet pada sync pertama).
 3. Jalankan di emulator atau HP (minSdk 24) dengan tombol Run.
 4. Membuat APK: Build > Build Bundle(s) / APK(s) > Build APK(s).
